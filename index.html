@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 33</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.3em;
+      color: #CD212A;
+      transition: transform 0.2s;
+      padding: 0;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+    .audio-button:hover {
+        transform: scale(1.2);
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 33: Lendo as Notícias de Ontem 🇮🇹<br>(Leggendo le Notizie di Ieri)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao e bentornato/a!</em> Às vezes, para contar uma boa história, não basta dizer o que aconteceu; precisamos explicar o que tinha acontecido *antes*. Na aula de hoje, vamos aprender a fazer exatamente isso. O tema são os <strong>Eventos em Sequência no Passado</strong>. Para narrar com precisão, vamos dominar o <strong>Trapassato Prossimo</strong>, o tempo verbal que descreve uma ação que ocorreu antes de outra ação no passado. É o "passado do passado". Com esta ferramenta, sua capacidade de contar histórias, reportar notícias e explicar situações complexas se tornará muito mais sofisticada, uma competência chave do nível B2. <em>Sei pronto/a a scoprire cosa era successo?</em> (Você está pronto/a para descobrir o que tinha acontecido?)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Notícias e Eventos</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>La notizia</strong> <button class="audio-button" onclick="playAudio('La notizia')">🔊</button></td>
+    <td>A notícia<br><span class="ipa">/la noˈtit.tsja/</span><br><span class="pronuncia-guia">(La no-TÍT-tsia)</span></td>
+    <td><strong>Il titolo (del giornale)</strong> <button class="audio-button" onclick="playAudio('Il titolo del giornale')">🔊</button></td>
+    <td>A manchete<br><span class="ipa">/il ˈti.to.lo/</span><br><span class="pronuncia-guia">(Il TÍ-to-lo)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il giornale</strong> <button class="audio-button" onclick="playAudio('Il giornale')">🔊</button></td>
+    <td>O jornal<br><span class="ipa">/il dʒorˈna.le/</span><br><span class="pronuncia-guia">(Il djor-NÁ-le)</span></td>
+    <td><strong>Il telegiornale (TG)</strong> <button class="audio-button" onclick="playAudio('Il telegiornale')">🔊</button></td>
+    <td>O telejornal<br><span class="ipa">/il te.le.dʒorˈna.le/</span><br><span class="pronuncia-guia">(Il te-le-djor-NÁ-le)</span></td>
+  </tr>
+  <tr>
+    <td><strong>L'articolo</strong> <button class="audio-button" onclick="playAudio('L\'articolo')">🔊</button></td>
+    <td>O artigo<br><span class="ipa">/larˈti.ko.lo/</span><br><span class="pronuncia-guia">(Lar-TÍ-co-lo)</span></td>
+    <td><strong>L'incidente</strong> <button class="audio-button" onclick="playAudio('L\'incidente')">🔊</button></td>
+    <td>O acidente<br><span class="ipa">/lin.tʃiˈdɛn.te/</span><br><span class="pronuncia-guia">(Lin-tchi-DÊN-te)</span></td>
+  </tr>
+    <tr>
+    <td><strong>La cronaca</strong> <button class="audio-button" onclick="playAudio('La cronaca')">🔊</button></td>
+    <td>A crônica, o noticiário<br><span class="ipa">/la ˈkrɔ.na.ka/</span><br><span class="pronuncia-guia">(La CRÓ-na-ca)</span></td>
+    <td><strong>Il testimone</strong> <button class="audio-button" onclick="playAudio('Il testimone')">🔊</button></td>
+    <td>A testemunha<br><span class="ipa">/il te.stiˈmɔ.ne/</span><br><span class="pronuncia-guia">(Il tes-ti-MÓ-ne)</span></td>
+  </tr>
+  <tr>
+    <td><strong>L'evento</strong> <button class="audio-button" onclick="playAudio('L\'evento')">🔊</button></td>
+    <td>O evento<br><span class="ipa">/leˈvɛn.to/</span><br><span class="pronuncia-guia">(Le-VÊN-to)</span></td>
+    <td><strong>Indagare</strong> <button class="audio-button" onclick="playAudio('Indagare')">🔊</button></td>
+    <td>Investigar<br><span class="ipa">/in.daˈɡa.re/</span><br><span class="pronuncia-guia">(In-da-GÁ-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>La rapina</strong> <button class="audio-button" onclick="playAudio('La rapina')">🔊</button></td>
+    <td>O assalto<br><span class="ipa">/la raˈpi.na/</span><br><span class="pronuncia-guia">(La ra-PÍ-na)</span></td>
+    <td><strong>Scoprire</strong> <button class="audio-button" onclick="playAudio('Scoprire')">🔊</button></td>
+    <td>Descobrir<br><span class="ipa">/skoˈpri.re/</span><br><span class="pronuncia-guia">(Sco-PRÍ-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il furto</strong> <button class="audio-button" onclick="playAudio('Il furto')">🔊</button></td>
+    <td>O furto<br><span class="ipa">/il ˈfur.to/</span><br><span class="pronuncia-guia">(Il FÚR-to)</span></td>
+    <td><strong>Arrestare</strong> <button class="audio-button" onclick="playAudio('Arrestare')">🔊</button></td>
+    <td>Prender<br><span class="ipa">/ar.reˈsta.re/</span><br><span class="pronuncia-guia">(Ar-res-TÁ-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il ladro</strong> <button class="audio-button" onclick="playAudio('Il ladro')">🔊</button></td>
+    <td>O ladrão<br><span class="ipa">/il ˈla.dro/</span><br><span class="pronuncia-guia">(Il LÁ-dro)</span></td>
+    <td><strong>Succedere</strong> <button class="audio-button" onclick="playAudio('Succedere')">🔊</button></td>
+    <td>Acontecer<br><span class="ipa">/sutˈtʃɛ.de.re/</span><br><span class="pronuncia-guia">(Su-TCHÊ-de-re)</span></td>
+  </tr>
+    <tr>
+    <td><strong>La polizia</strong> <button class="audio-button" onclick="playAudio('La polizia')">🔊</button></td>
+    <td>A polícia<br><span class="ipa">/la po.litˈtsi.a/</span><br><span class="pronuncia-guia">(La po-li-TSÍ-a)</span></td>
+    <td><strong>Prima</strong> <button class="audio-button" onclick="playAudio('Prima')">🔊</button></td>
+    <td>Antes<br><span class="ipa">/ˈpri.ma/</span><br><span class="pronuncia-guia">(PRÍ-ma)</span></td>
+  </tr>
+    <tr>
+    <td><strong>I carabinieri</strong> <button class="audio-button" onclick="playAudio('I carabinieri')">🔊</button></td>
+    <td>A polícia militar italiana<br><span class="ipa">/i ka.ra.biˈnjɛ.ri/</span><br><span class="pronuncia-guia">(I ca-ra-bi-NIÉ-ri)</span></td>
+    <td><strong>Già</strong> <button class="audio-button" onclick="playAudio('Già')">🔊</button></td>
+    <td>Já<br><span class="ipa">/dʒa/</span><br><span class="pronuncia-guia">(djá)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 Il Trapassato Prossimo: O Passado do Passado</h4>
+  <p>O <em>Trapassato Prossimo</em> é um tempo verbal composto que descreve uma ação que aconteceu <strong>antes de outra ação também no passado</strong>. É essencial para estabelecer uma sequência cronológica clara em uma narrativa.</p>
+  
+  <h4>Como se Forma o Trapassato Prossimo?</h4>
+  <p>A fórmula é muito parecida com a do Passato Prossimo. A única diferença é que o verbo auxiliar está no <strong>IMPERFETTO</strong>.</p>
+  <p><strong>Fórmula: [ Auxiliar ESSERE ou AVERE no Imperfetto ] + [ Particípio Passado do Verbo Principal ]</strong></p>
+   <table>
+    <tr><th>Pessoa</th><th>AVERE (Imperfetto)</th><th>ESSERE (Imperfetto)</th></tr>
+    <tr><td>Io</td><td><strong>avevo</strong></td><td><strong>ero</strong></td></tr>
+    <tr><td>Tu</td><td><strong>avevi</strong></td><td><strong>eri</strong></td></tr>
+    <tr><td>Lui/Lei</td><td><strong>aveva</strong></td><td><strong>era</strong></td></tr>
+    <tr><td>Noi</td><td><strong>avevamo</strong></td><td><strong>eravamo</strong></td></tr>
+    <tr><td>Voi</td><td><strong>avevate</strong></td><td><strong>eravate</strong></td></tr>
+    <tr><td>Loro</td><td><strong>avevano</strong></td><td><strong>erano</strong></td></tr>
+  </table>
+  <p><strong>Lembre-se:</strong> A escolha entre `essere` e `avere` e as regras de concordância do particípio são <strong>exatamente as mesmas</strong> que você aprendeu para o Passato Prossimo.</p>
+  <ul>
+      <li>Verbos transitivos -> AVERE: Io <strong>avevo mangiato</strong>.</li>
+      <li>Verbos de movimento/estado -> ESSERE: Lei <strong>era partita</strong>. / Loro <strong>erano partiti</strong>.</li>
+  </ul>
+
+  <h4>Quando Usar o Trapassato Prossimo?</h4>
+  <p>Use o Trapassato para a <strong>ação mais antiga (Ação 1)</strong>, enquanto a ação mais recente no passado (Ação 2) usa o Passato Prossimo ou o Imperfetto.</p>
+    <table>
+        <tr><th>Exemplo de Narrativa + Áudio</th><th>Análise da Linha do Tempo</th></tr>
+        <tr>
+            <td>Quando <strong>sono arrivato</strong> (Ação 2) alla stazione, il treno <strong>era già partito</strong> (Ação 1). <button class="audio-button" onclick="playAudio('Quando sono arrivato alla stazione, il treno era già partito.')">🔊</button></td>
+            <td><strong>PASSADO ANTIGO (Ação 1):</strong> O trem partiu.<br><strong>PASSADO RECENTE (Ação 2):</strong> Eu cheguei.</td>
+        </tr>
+         <tr>
+            <td>Ieri ho mangiato la pasta che mia nonna <strong>aveva preparato</strong> (Ação 1). <button class="audio-button" onclick="playAudio('Ieri ho mangiato la pasta che mia nonna aveva preparato.')">🔊</button></td>
+            <td><strong>PASSADO ANTIGO (Ação 1):</strong> Minha avó preparou a massa.<br><strong>PASSADO RECENTE (Ação 2):</strong> Eu comi a massa.</td>
+        </tr>
+         <tr>
+            <td>Le strade <strong>erano</strong> bagnate (Cenário) perché <strong>aveva piovuto</strong> (Ação 1) tutta la notte. <button class="audio-button" onclick="playAudio('Le strade erano bagnate perché aveva piovuto tutta la notte.')">🔊</button></td>
+            <td><strong>PASSADO ANTIGO (Ação 1):</strong> Choveu.<br><strong>CENÁRIO PASSADO (Resultado):</strong> As ruas estavam molhadas.</td>
+        </tr>
+    </table>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Ho letto sul giornale della rapina di ieri. <button class="audio-button" onclick="playAudio('Ho letto sul giornale della rapina di ieri.')">🔊</button></td><td><span class="ipa">/ɔ ˈlɛt.to sul dʒorˈna.le ˈdel.la raˈpi.na di ˈjɛ.ri/</span><br><span class="pronuncia-guia">(Ó LÉT-to sul djor-NÁ-le DÉL-la ra-PÍ-na di IÉ-ri)</span></td><td>Eu li no jornal sobre o assalto de ontem.</td></tr>
+    <tr><td>2. Quando la polizia è arrivata, i ladri erano già scappati. <button class="audio-button" onclick="playAudio('Quando la polizia è arrivata, i ladri erano già scappati.')">🔊</button></td><td><span class="ipa">/ˈkwan.do la po.litˈtsi.a ɛ ar.riˈva.ta i ˈla.dri ˈɛ.ra.no ˈdʒa skapˈpa.ti/</span><br><span class="pronuncia-guia">(QUÁN-do la po-li-TSÍ-a é ar-ri-VÁ-ta, i LÁ-dri É-ra-no djá scap-PÁ-ti)</span></td><td>Quando a polícia chegou, os ladrões já tinham escapado.</td></tr>
+    <tr><td>3. Non ho potuto comprare il biglietto perché avevo dimenticato il portafoglio a casa. <button class="audio-button" onclick="playAudio('Non ho potuto comprare il biglietto perché avevo dimenticato il portafoglio a casa.')">🔊</button></td><td><span class="ipa">/non ɔ poˈtu.to komˈpra.re il biʎˈʎet.to perˈke aˈve.vo di.men.tiˈka.to il por.taˈfɔʎ.ʎo a ˈka.za/</span><br><span class="pronuncia-guia">(Non ó po-TÚ-to com-PRÁ-re il bi-LHÉT-to per-KÉ a-VÊ-vo di-men-ti-CÁ-to il por-ta-FÓ-lho a KÁ-za)</span></td><td>Não pude comprar a passagem porque eu tinha esquecido a carteira em casa.</td></tr>
+    <tr><td>4. Ieri ho incontrato un amico che non vedevo da molti anni. <button class="audio-button" onclick="playAudio('Ieri ho incontrato un amico che non vedevo da molti anni.')">🔊</button></td><td><span class="ipa">/ˈjɛ.ri ɔ in.konˈtra.to un aˈmi.ko ke non veˈde.vo da ˈmol.ti ˈan.ni/</span><br><span class="pronuncia-guia">(IÉ-ri ó in-con-TRÁ-to un a-MÍ-co ke non ve-DÊ-vo da MÓL-ti ÁN-ni)</span></td><td>Ontem encontrei um amigo que não via há muitos anos.</td></tr>
+    <tr><td>5. Non l'ho riconosciuto subito perché era molto cambiato. <button class="audio-button" onclick="playAudio('Non l\'ho riconosciuto subito perché era molto cambiato.')">🔊</button></td><td><span class="ipa">/non lɔ ri.ko.noʃˈʃu.to ˈsu.bi.to perˈke ˈɛ.ra ˈmol.to kamˈbja.to/</span><br><span class="pronuncia-guia">(Non ló ri-co-no-SHÚ-to SÚ-bi-to per-KÉ É-ra MÓL-to cam-BIÁ-to)</span></td><td>Não o reconheci imediatamente porque ele tinha mudado muito.</td></tr>
+    <tr><td>6. La festa era già iniziata quando siamo arrivati. <button class="audio-button" onclick="playAudio('La festa era già iniziata quando siamo arrivati.')">🔊</button></td><td><span class="ipa">/la ˈfɛ.sta ˈɛ.ra ˈdʒa i.nitˈtsja.ta ˈkwan.do ˈsja.mo ar.riˈva.ti/</span><br><span class="pronuncia-guia">(La FÉS-ta É-ra djá i-ni-TSIÁ-ta QUÁN-do SIÁ-mo ar-ri-VÁ-ti)</span></td><td>A festa já tinha começado quando chegamos.</td></tr>
+    <tr><td>7. Molti invitati avevano già mangiato la torta. <button class="audio-button" onclick="playAudio('Molti invitati avevano già mangiato la torta.')">🔊</button></td><td><span class="ipa">/ˈmol.ti in.viˈta.ti aˈve.va.no ˈdʒa manˈdʒa.to la ˈtor.ta/</span><br><span class="pronuncia-guia">(MÓL-ti in-vi-TÁ-ti a-VÊ-va-no djá man-DJÁ-to la TÓR-ta)</span></td><td>Muitos convidados já tinham comido o bolo.</td></tr>
+    <tr><td>8. Era stanco perché aveva lavorato fino a tardi. <button class="audio-button" onclick="playAudio('Era stanco perché aveva lavorato fino a tardi.')">🔊</button></td><td><span class="ipa">/ˈɛ.ra ˈstaŋ.ko perˈke aˈve.va la.voˈra.to ˈfi.no a ˈtar.di/</span><br><span class="pronuncia-guia">(É-ra STÁN-co per-KÉ a-VÊ-va la-vo-RÁ-to FÍ-no a TÁR-di)</span></td><td>Ele estava cansado porque tinha trabalhado até tarde.</td></tr>
+    <tr><td>9. Ho capito la storia solo dopo che me l'avevi spiegata. <button class="audio-button" onclick="playAudio('Ho capito la storia solo dopo che me l\'avevi spiegata.')">🔊</button></td><td><span class="ipa">/ɔ kaˈpi.to la ˈstɔ.rja ˈso.lo ˈdɔ.po ke me laˈve.vi spjeˈɡa.ta/</span><br><span class="pronuncia-guia">(Ó ca-PÍ-to la STÓ-ria SÔ-lo DÔ-po ke me la-VÊ-vi spie-GÁ-ta)</span></td><td>Entendi a história só depois que você a tinha me explicado.</td></tr>
+    <tr><td>10. Non sapevo che tu fossi già partito. <button class="audio-button" onclick="playAudio('Non sapevo che tu fossi già partito.')">🔊</button></td><td><span class="ipa">/non saˈpe.vo ke ˈtu ˈfos.si ˈdʒa parˈti.to/</span><br><span class="pronuncia-guia">(Non sa-PÊ-vo ke tu FÓS-si djá par-TÍ-to)</span></td><td>Eu não sabia que você já tinha partido.</td></tr>
+    <tr><td>11. Hanno venduto la casa dove avevano vissuto per vent'anni. <button class="audio-button" onclick="playAudio('Hanno venduto la casa dove avevano vissuto per vent\'anni.')">🔊</button></td><td><span class="ipa">/ˈan.no venˈdu.to la ˈka.za ˈdo.ve aˈve.va.no visˈsu.to per venˈtan.ni/</span><br><span class="pronuncia-guia">(ÁN-no ven-DÚ-to la KÁ-za DÔ-ve a-VÊ-va-no vis-SÚ-to per ven-TÁN-ni)</span></td><td>Eles venderam a casa onde tinham morado por vinte anos.</td></tr>
+    <tr><td>12. La polizia ha arrestato l'uomo che aveva fatto la rapina. <button class="audio-button" onclick="playAudio('La polizia ha arrestato l\'uomo che aveva fatto la rapina.')">🔊</button></td><td><span class="ipa">/la po.litˈtsi.a a ar.reˈsta.to ˈlwɔ.mo ke aˈve.va ˈfat.to la raˈpi.na/</span><br><span class="pronuncia-guia">(La po-li-TSÍ-a á ar-res-TÁ-to LUÔ-mo ke a-VÊ-va FÁT-to la ra-PÍ-na)</span></td><td>A polícia prendeu o homem que tinha feito o assalto.</td></tr>
+    <tr><td>13. Non ero mai stata in un posto così bello. <button class="audio-button" onclick="playAudio('Non ero mai stata in un posto così bello.')">🔊</button></td><td><span class="ipa">/non ˈɛ.ro ˈmai ˈsta.ta in um ˈpɔ.sto koˈsi ˈbɛl.lo/</span><br><span class="pronuncia-guia">(Non É-ro mái STÁ-ta in um PÓS-to co-ZÍ BÉL-lo)</span></td><td>Eu nunca tinha estado em um lugar tão bonito. (dito por uma mulher)</td></tr>
+    <tr><td>14. Ho perso l'autobus perché non mi ero svegliato in tempo. <button class="audio-button" onclick="playAudio('Ho perso l\'autobus perché non mi ero svegliato in tempo.')">🔊</button></td><td><span class="ipa">/ɔ ˈpɛr.so ˈlau.to.bus perˈke nom mi ˈɛ.ro zveʎˈʎa.to in ˈtɛm.po/</span><br><span class="pronuncia-guia">(Ó PÉR-so LÁU-to-bus per-KÉ nom mi É-ro zve-LHIÁ-to in TÊM-po)</span></td><td>Perdi o ônibus porque não tinha acordado a tempo.</td></tr>
+    <tr><td>15. I testimoni hanno raccontato quello che era successo. <button class="audio-button" onclick="playAudio('I testimoni hanno raccontato quello che era successo.')">🔊</button></td><td><span class="ipa">/i te.stiˈmɔ.ni ˈan.no rak.konˈta.to ˈkwel.lo ke ˈɛ.ra sutˈtʃɛs.so/</span><br><span class="pronuncia-guia">(I tes-ti-MÓ-ni ÁN-no rak-con-TÁ-to QUÉL-lo ke É-ra su-TCHÊS-so)</span></td><td>As testemunhas contaram o que tinha acontecido.</td></tr>
+    <tr><td>16. Non avevo capito la domanda che mi avevi fatto. <button class="audio-button" onclick="playAudio('Non avevo capito la domanda che mi avevi fatto.')">🔊</button></td><td><span class="ipa">/non aˈve.vo kaˈpi.to la doˈman.da ke mi aˈve.vi ˈfat.to/</span><br><span class="pronuncia-guia">(Non a-VÊ-vo ca-PÍ-to la do-MÁN-da ke mi a-VÊ-vi FÁT-to)</span></td><td>Eu не tinha entendido a pergunta que você tinha me feito.</td></tr>
+    <tr><td>17. Abbiamo scoperto che ci avevano detto una bugia. <button class="audio-button" onclick="playAudio('Abbiamo scoperto che ci avevano detto una bugia.')">🔊</button></td><td><span class="ipa">/abˈbja.mo skoˈpɛr.to ke tʃi aˈve.va.no ˈdet.to ˈu.na buˈdʒi.a/</span><br><span class="pronuncia-guia">(Ab-BIÁ-mo sco-PÉR-to ke tchi a-VÊ-va-no DÉT-to Ú-na bu-DJÍ-a)</span></td><td>Descobrimos que eles tinham nos contado uma mentira.</td></tr>
+    <tr><td>18. Il film era già cominciato, ma siamo entrati lo stesso. <button class="audio-button" onclick="playAudio('Il film era già cominciato, ma siamo entrati lo stesso.')">🔊</button></td><td><span class="ipa">/il ˈfilm ˈɛ.ra ˈdʒa ko.minˈtʃa.to ma ˈsja.mo enˈtra.ti lo ˈstes.so/</span><br><span class="pronuncia-guia">(Il film É-ra djá co-min-TCHÁ-to, ma SIÁ-mo en-TRÁ-ti lo STÉS-so)</span></td><td>O filme já tinha começado, mas entramos mesmo assim.</td></tr>
+    <tr><td>19. Non sapevo che la lezione fosse già finita. <button class="audio-button" onclick="playAudio('Non sapevo che la lezione fosse già finita.')">🔊</button></td><td><span class="ipa">/non saˈpe.vo ke la letˈtsjo.ne ˈfos.se ˈdʒa fiˈni.ta/</span><br><span class="pronuncia-guia">(Non sa-PÊ-vo ke la le-TSIÔ-ne FÓS-se djá fi-NÍ-ta)</span></td><td>Eu não sabia que a aula já tinha terminado.</td></tr>
+    <tr><td>20. La città era più bella di come l'avevo immaginata. <button class="audio-button" onclick="playAudio('La città era più bella di come l\'avevo immaginata.')">🔊</button></td><td><span class="ipa">/la tʃitˈta ˈɛ.ra ˈpju ˈbɛl.la di ˈko.me laˈve.vo im.ma.dʒiˈna.ta/</span><br><span class="pronuncia-guia">(La tchi-TÁ É-ra piú BÉL-la di CÔ-me la-VÊ-vo im-ma-dji-NÁ-ta)</span></td><td>A cidade era mais bonita do que eu a tinha imaginado.</td></tr>
+    <tr><td>21. Perché non hai mangiato? Non avevi fame? <button class="audio-button" onclick="playAudio('Perché non hai mangiato? Non avevi fame?')">🔊</button></td><td><span class="ipa">/perˈke non ˈai manˈdʒa.to non aˈve.vi ˈfa.me/</span><br><span class="pronuncia-guia">(Per-KÉ non ái man-DJÁ-to? Non a-VÊ-vi FÁ-me?)</span></td><td>Por que você não comeu? Não estava com fome?</td></tr>
+    <tr><td>22. Appena ebbi finito, uscii. <button class="audio-button" onclick="playAudio('Appena ebbi finito, uscii.')">🔊</button></td><td><span class="ipa">/apˈpe.na ˈɛb.bi fiˈni.to uʃˈʃi.i/</span><br><span class="pronuncia-guia">(Ap-PÊ-na ÉB-bi fi-NÍ-to, u-SHÍ-i)</span></td><td>Assim que eu terminei, saí.</td></tr>
+    <tr><td>23. Non mi avevi detto che saresti venuto. <button class="audio-button" onclick="playAudio('Non mi avevi detto che saresti venuto.')">🔊</button></td><td><span class="ipa">/nom mi aˈve.vi ˈdet.to ke saˈre.sti veˈnu.to/</span><br><span class="pronuncia-guia">(Nom mi a-VÊ-vi DÉT-to ke sa-RÉS-ti ve-NÚ-to)</span></td><td>Você не tinha me dito que viria.</td></tr>
+    <tr><td>24. Ho capito subito che era successo qualcosa di grave. <button class="audio-button" onclick="playAudio('Ho capito subito che era successo qualcosa di grave.')">🔊</button></td><td><span class="ipa">/ɔ kaˈpi.to ˈsu.bi.to ke ˈɛ.ra sutˈtʃɛs.so kwalˈkɔ.za di ˈɡra.ve/</span><br><span class="pronuncia-guia">(Ó ca-PÍ-to SÚ-bi-to ke É-ra su-TCHÊS-so qual-CÓ-za di GRÁ-ve)</span></td><td>Entendi imediatamente que algo grave tinha acontecido.</td></tr>
+    <tr><td>25. La notizia che avevo letto sul giornale era falsa. <button class="audio-button" onclick="playAudio('La notizia che avevo letto sul giornale era falsa.')">🔊</button></td><td><span class="ipa">/la noˈtit.tsja ke aˈve.vo ˈlɛt.to sul dʒorˈna.le ˈɛ.ra ˈfal.sa/</span><br><span class="pronuncia-guia">(La no-TÍT-tsia ke a-VÊ-vo LÉT-to sul djor-NÁ-le É-ra FÁL-sa)</span></td><td>A notícia que eu tinha lido no jornal era falsa.</td></tr>
+    <tr><td>26. Ieri non siamo usciti perché aveva nevicato molto. <button class="audio-button" onclick="playAudio('Ieri non siamo usciti perché aveva nevicato molto.')">🔊</button></td><td><span class="ipa">/ˈjɛ.ri non ˈsja.mo uʃˈʃi.ti perˈke aˈve.va ne.viˈka.to ˈmol.to/</span><br><span class="pronuncia-guia">(IÉ-ri non SIÁ-mo u-SHÍ-ti per-KÉ a-VÊ-va ne-vi-CÁ-to MÓL-to)</span></td><td>Ontem não saímos porque tinha nevado muito.</td></tr>
+    <tr><td>27. Avevo appena finito di cenare quando sei arrivato. <button class="audio-button" onclick="playAudio('Avevo appena finito di cenare quando sei arrivato.')">🔊</button></td><td><span class="ipa">/aˈve.vo apˈpe.na fiˈni.to di tʃeˈna.re ˈkwan.do ˈsɛi ar.riˈva.to/</span><br><span class="pronuncia-guia">(A-VÊ-vo ap-PÊ-na fi-NÍ-to di tche-NÁ-re QUÁN-do séi ar-ri-VÁ-to)</span></td><td>Eu tinha acabado de jantar quando você chegou.</td></tr>
+    <tr><td>28. Il bambino piangeva perché era caduto dalla bici. <button class="audio-button" onclick="playAudio('Il bambino piangeva perché era caduto dalla bici.')">🔊</button></td><td><span class="ipa">/il bamˈbi.no pjanˈdʒe.va perˈke ˈɛ.ra kaˈdu.to ˈdal.la ˈbi.tʃi/</span><br><span class="pronuncia-guia">(Il bam-BÍ-no pian-DJÊ-va per-KÉ É-ra ca-DÚ-to DÁL-la BÍ-tchi)</span></td><td>O menino chorava porque tinha caído da bicicleta.</td></tr>
+    <tr><td>29. Pensavo che mi avessi telefonato tu. <button class="audio-button" onclick="playAudio('Pensavo che mi avessi telefonato tu.')">🔊</button></td><td><span class="ipa">/penˈsa.vo ke mi aˈves.si te.le.foˈna.to ˈtu/</span><br><span class="pronuncia-guia">(Pen-SÁ-vo ke mi a-VÉS-si te-le-fo-NÁ-to tu)</span></td><td>Eu pensava que você tivesse me telefonado.</td></tr>
+    <tr><td>30. Non ero sicuro se avessero già mangiato. <button class="audio-button" onclick="playAudio('Non ero sicuro se avessero già mangiato.')">🔊</button></td><td><span class="ipa">/non ˈɛ.ro siˈku.ro se aˈves.se.ro ˈdʒa manˈdʒa.to/</span><br><span class="pronuncia-guia">(Non É-ro si-CÚ-ro se a-VÉS-se-ro djá man-DJÁ-to)</span></td><td>Eu não tinha certeza se eles já tinham comido.</td></tr>
+    <tr><td>31. Ho indossato il cappotto che mi avevi regalato. <button class="audio-button" onclick="playAudio('Ho indossato il cappotto che mi avevi regalato.')">🔊</button></td><td><span class="ipa">/ɔ in.dosˈsa.to il kapˈpɔt.to ke mi aˈve.vi re.ɡaˈla.to/</span><br><span class="pronuncia-guia">(Ó in-dos-SÁ-to il cap-PÓT-to ke mi a-VÊ-vi re-ga-LÁ-to)</span></td><td>Vesti o casaco que você tinha me dado de presente.</td></tr>
+    <tr><td>32. Ci siamo accorti che qualcuno era entrato in casa. <button class="audio-button" onclick="playAudio('Ci siamo accorti che qualcuno era entrato in casa.')">🔊</button></td><td><span class="ipa">/tʃi ˈsja.mo akˈkɔr.ti ke kwalˈku.no ˈɛ.ra enˈtra.to in ˈka.za/</span><br><span class="pronuncia-guia">(Tchi SIÁ-mo ak-CÓR-ti ke qual-CÚ-no É-ra en-TRÁ-to in KÁ-za)</span></td><td>Percebemos que alguém tinha entrado em casa.</td></tr>
+    <tr><td>33. Non trovavo le chiavi perché le avevo lasciate in ufficio. <button class="audio-button" onclick="playAudio('Non trovavo le chiavi perché le avevo lasciate in ufficio.')">🔊</button></td><td><span class="ipa">/non troˈva.vo le ˈkja.vi perˈke le aˈve.vo laʃˈʃa.te in ufˈfi.tʃo/</span><br><span class="pronuncia-guia">(Non tro-VÁ-vo le QUIÁ-vi per-KÉ le a-VÊ-vo la-SHÁ-te in uf-FÍ-tcho)</span></td><td>Eu не encontrava as chaves porque as tinha deixado no escritório.</td></tr>
+    <tr><td>34. Dopo che avemmo finito di parlare, se ne andò. <button class="audio-button" onclick="playAudio('Dopo che avemmo finito di parlare, se ne andò.')">🔊</button></td><td><span class="ipa">/ˈdɔ.po ke aˈvem.mo fiˈni.to di parˈla.re se ne anˈdɔ/</span><br><span class="pronuncia-guia">(DÔ-po ke a-VÉM-mo fi-NÍ-to di par-LÁ-re, se ne an-DÓ)</span></td><td>Depois que terminamos de falar, ele foi embora.</td></tr>
+    <tr><td>35. Avevo già visto quel film, così ho proposto di vederne un altro. <button class="audio-button" onclick="playAudio('Avevo già visto quel film, così ho proposto di vederne un altro.')">🔊</button></td><td><span class="ipa">/aˈve.vo ˈdʒa ˈvi.sto kwel ˈfilm koˈsi ɔ proˈpo.sto di veˈder.ne uˈnal.tro/</span><br><span class="pronuncia-guia">(A-VÊ-vo djá VÍS-to quél film, co-ZÍ ó pro-PÔS-to di ve-DÉR-ne u-NÁL-tro)</span></td><td>Eu já tinha visto aquele filme, então propus ver outro.</td></tr>
+    <tr><td>36. Era chiaro che non aveva studiato. <button class="audio-button" onclick="playAudio('Era chiaro che non aveva studiato.')">🔊</button></td><td><span class="ipa">/ˈɛ.ra ˈkja.ro ke non aˈve.va stuˈdja.to/</span><br><span class="pronuncia-guia">(É-ra QUIÁ-ro ke non a-VÊ-va stu-DIÁ-to)</span></td><td>Estava claro que ele não tinha estudado.</td></tr>
+    <tr><td>37. Non sapevamo che si fossero già sposati. <button class="audio-button" onclick="playAudio('Non sapevamo che si fossero già sposati.')">🔊</button></td><td><span class="ipa">/non sa.peˈva.mo ke si ˈfos.se.ro ˈdʒa spoˈza.ti/</span><br><span class="pronuncia-guia">(Non sa-pe-VÁ-mo ke si FÓS-se-ro djá spo-ZÁ-ti)</span></td><td>Nós não sabíamos que eles já tinham se casado.</td></tr>
+    <tr><td>38. La polizia ha trovato l'auto che i ladri avevano rubato. <button class="audio-button" onclick="playAudio('La polizia ha trovato l\'auto che i ladri avevano rubato.')">🔊</button></td><td><span class="ipa">/la po.litˈtsi.a a troˈva.to ˈlau.to ke i ˈla.dri aˈve.va.no ruˈba.to/</span><br><span class="pronuncia-guia">(La po-li-TSÍ-a á tro-VÁ-to LÁU-to ke i LÁ-dri a-VÊ-va-no ru-BÁ-to)</span></td><td>A polícia encontrou o carro que os ladrões tinham roubado.</td></tr>
+    <tr><td>39. Ho chiamato Marco, ma era appena uscito. <button class="audio-button" onclick="playAudio('Ho chiamato Marco, ma era appena uscito.')">🔊</button></td><td><span class="ipa">/ɔ kjaˈma.to ˈmar.ko ma ˈɛ.ra apˈpe.na uʃˈʃi.to/</span><br><span class="pronuncia-guia">(Ó kia-MÁ-to MÁR-co, ma É-ra ap-PÊ-na u-SHÍ-to)</span></td><td>Liguei para o Marco, mas ele tinha acabado de sair.</td></tr>
+    <tr><td>40. Quando l'ho conosciuta, aveva già viaggiato in tutto il mondo. <button class="audio-button" onclick="playAudio('Quando l\'ho conosciuta, aveva già viaggiato in tutto il mondo.')">🔊</button></td><td><span class="ipa">/ˈkwan.do lɔ ko.noʃˈʃu.ta aˈve.va ˈdʒa vjadˈdʒa.to in ˈtut.to il ˈmon.do/</span><br><span class="pronuncia-guia">(QUÁN-do ló co-no-SHÚ-ta, a-VÊ-va djá via-DJÁ-to in TÚT-to il MÔN-do)</span></td><td>Quando a conheci, ela já tinha viajado pelo mundo todo.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: Un Giallo in Treno</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Ieri ho preso il treno per tornare a casa. Era un viaggio tranquillo. Stavo leggendo un libro che avevo comprato quella mattina. A un certo punto, ho sentito delle urla. Una signora ha detto che qualcuno le aveva rubato la borsa. Era disperata perché dentro c'erano i documenti e il portafoglio che suo marito le aveva regalato. Tutti i passeggeri si sono preoccupati. Il controllore è arrivato subito. Ha chiesto alla signora dove aveva messo la borsa. Lei ha risposto che l'aveva lasciata sul sedile mentre era andata in bagno. Quando è tornata, la borsa non c'era più. Fortunatamente, un ragazzo che era seduto di fronte a lei aveva visto tutto e ha descritto il ladro alla polizia, che era già salita sul treno alla stazione successiva.
+</p>
+<p><strong>Pergunta:</strong> Por que a senhora estava tão desesperada?</p>
+<ol type="A">
+  <li>Perché aveva perso il treno.</li>
+  <li>Perché nella borsa c'erano i documenti e il portafoglio che suo marito le aveva regalato.</li>
+  <li>Perché il controllore le aveva fatto una multa.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Complete a frase: "Quando sono arrivato, tu (mangiare) _________ già."</li>
+    <li>Conjugue o verbo na forma correta: "Ho perso l'aereo perché (io/partire) _________ troppo tardi da casa."</li>
+    <li>Complete a frase: "Le strade erano bagnate perché (piovere) _________."</li>
+    <li>Traduza para o italiano: "Ele não estudou, por isso não passou na prova." (Use o Trapassato)</li>
+    <li>Complete a frase: "Non sapevo che voi (tornare) _________ dalle vacanze."</li>
+    <li>Conjugue o verbo na forma correta: "Ha detto che (lui/vedere) _________ già quel film."</li>
+    <li>Traduza para o italiano: "Ela estava cansada porque tinha trabalhado muito."</li>
+    <li>Complete a frase: "Quando l'ho chiamata, lei (uscire) _________ da poco."</li>
+    <li>Conjugue o verbo na forma correta: "Abbiamo visitato la casa che (loro/comprare) _________."</li>
+    <li>Traduza para o italiano: "Eu não tinha entendido o que você tinha dito."</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: O Som do `QU` vs. `GU`</h4>
+  <p>Estes dois sons podem parecer similares, mas a pronúncia é diferente e muda o significado das palavras.</p>
+  <ul>
+    <li><strong>QU (+a,e,i,o):</strong> O som é de "ku", como em "quando". A letra `u` é pronunciada como uma semivogal rápida.
+      <ul>
+        <li>Ex: <strong>qua</strong>ndo, <strong>que</strong>sto, <strong>qui</strong>ndi, <strong>quo</strong>tidiano.</li>
+      </ul>
+    </li>
+    <li><strong>GU (+a,e,i,o):</strong> O som é de "gu", como em "guarda". A letra `u` também é pronunciada como uma semivogal.
+      <ul>
+        <li>Ex: <strong>gua</strong>rdare, <strong>gue</strong>rra, <strong>gui</strong>dare, lin<strong>gua</strong>.</li>
+      </ul>
+    </li>
+  </ul>
+   <p>A diferença está na primeira consoante: `k` vs `g`. Pratique dizer pares como `quando` (quando) e `guanto` (luva) para sentir a distinção.</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>La Gazzetta dello Sport</h4>
+  <p>Se você entrar em qualquer bar italiano pela manhã, verá homens lendo um jornal de páginas cor-de-rosa. Esse é "La Gazzetta dello Sport", o jornal esportivo mais antigo e importante da Itália. Fundado em 1896, é uma verdadeira instituição. Ler a "Gazzetta" (ou "la rosa", como é apelidada) é um ritual diário para milhões de "tifosi" (torcedores). O jornal não cobre apenas o futebol (<em>il calcio</em>), mas todos os esportes, com uma paixão e um detalhismo incríveis. Discutir as notícias, as notas dos jogadores ("le pagelle") e as polêmicas que a Gazzetta publicou no dia anterior é uma parte fundamental da conversa no bar, no trabalho e em família. É um exemplo perfeito de como o esporte é parte integrante da cultura e da identidade nacional italiana.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>O <strong>Trapassato Prossimo</strong> descreve uma ação no passado que aconteceu <strong>antes</strong> de outra ação também no passado.</li>
+  <li>É formado pelo auxiliar <strong>essere</strong> ou <strong>avere</strong> no tempo <strong>Imperfetto</strong> + o <strong>Particípio Passado</strong>.</li>
+  <li>A escolha do auxiliar e as regras de concordância do particípio são as mesmas do Passato Prossimo.</li>
+  <li>É o tempo verbal que permite organizar eventos em uma linha do tempo, essencial para narrativas complexas.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Conte uma pequena história sobre um imprevisto. Escreva 3 frases. Na primeira, descreva o que você estava fazendo (Imperfetto). Na segunda, narre o que aconteceu (Passato Prossimo). Na terceira, explique por que o imprevisto aconteceu, usando o Trapassato Prossimo. Exemplo: <em>"Ieri sera guardavo un film. All'improvviso, è andata via la luce. Non avevo pagato la bolletta!"</em>. <em>In bocca al lupo!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>B</strong> (Perché nella borsa c'erano i documenti e il portafoglio che suo marito le aveva regalato.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>avevi già mangiato</li>
+    <li>ero partito/a</li>
+    <li>aveva piovuto</li>
+    <li>Non ha passato l'esame perché non aveva studiato.</li>
+    <li>eravate tornati/e</li>
+    <li>aveva già visto</li>
+    <li>Era stanca perché aveva lavorato molto.</li>
+    <li>era uscita</li>
+    <li>avevano comprato</li>
+    <li>Non avevo capito cosa avevi detto.</li>
+  </ol>
+</div>
+
+<!-- Script para tocar o áudio -->
+<script>
+    function playAudio(text) {
+      // Verifica se o navegador suporta a API
+      if ('speechSynthesis' in window) {
+        // Cancela qualquer áudio que esteja tocando
+        window.speechSynthesis.cancel();
+        
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'it-IT'; // Define o idioma para italiano
+        utterance.rate = 0.9; // Velocidade um pouco mais lenta para clareza
+        
+        window.speechSynthesis.speak(utterance);
+      } else {
+        alert("Desculpe, seu navegador não suporta a funcionalidade de áudio.");
+      }
+    }
+</script>
+
+</body>
+</html>
